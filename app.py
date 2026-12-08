@@ -1,1 +1,5 @@
 print("App v1.0 - hotfixed")
+print("Adding auth logic...")
+print("Auth in progress")
+print("User login form")
+print("Password validation")
